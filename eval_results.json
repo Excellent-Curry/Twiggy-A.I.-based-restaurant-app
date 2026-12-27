@@ -1,0 +1,43 @@
+{
+ "summary": {
+  "ran": 3,
+  "errors": [],
+  "passed": 3,
+  "constraint_violations": 0,
+  "avg_tool_calls": 7.0,
+  "avg_seconds": 24.8,
+  "est_cost_usd": 0.015
+ },
+ "results": [
+  {
+   "id": 1,
+   "ok": true,
+   "violations": [],
+   "tools": 6,
+   "seconds": 14.8,
+   "in": 9647,
+   "out": 188,
+   "reply": "I've added Kadai Paneer (Regular) from Tadka Cafe 73 to your cart. \nIt's vegetarian, spice level 4, peanut-free, costs 272 (under your 300 budget), and has an estimated arrival time of 27 minutes. \n\nWould you like to reply \"yes\" to confirm?"
+  },
+  {
+   "id": 2,
+   "ok": true,
+   "violations": [],
+   "tools": 6,
+   "seconds": 16.3,
+   "in": 8221,
+   "out": 169,
+   "reply": "I have added Millet Khichdi (Regular) from Dosa Point 38 to your cart. \n\n**Cart Items:**\n- Millet Khichdi (Regular) x1: \u20b9338\n\n**Total:** \u20b9338  \n**Estimated Delivery Time:** 32 minutes\n\nPlease reply \"yes\" to proceed."
+  },
+  {
+   "id": 3,
+   "ok": true,
+   "violations": [],
+   "tools": 9,
+   "seconds": 43.2,
+   "in": 27697,
+   "out": 189,
+   "reply": "Sorry, please rephrase that."
+  }
+ ]
+}
